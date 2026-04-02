@@ -1,1 +1,12 @@
-Welcome to the Dromi wiki!
+# Homepage
+
+> **Aggiornato a Dromi 1.0.0 _Ultima Versione_**
+
+Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
+
+# Pagine
+###### Inizio con i dr
+- Installare Dromi
+- fare la prima GUI con Dromi
+- Installare il primo pacchetto con `pip`
+- Usare il pacchetto installato
