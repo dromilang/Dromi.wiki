@@ -11,4 +11,4 @@ Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
 - [Installare il primo pacchetto con pip (e usarlo)](https://github.com/DeMENIGECO/Dromi/wiki/Installare-il-primo-pacchetto-con-pip)
 
 ## About delle versioni
-- 1.0.0
+- [1.0.0](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.0)
