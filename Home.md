@@ -9,3 +9,6 @@ Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
 - [Installare Dromi](https://github.com/DeMENIGECO/Dromi/wiki/Installare-Dromi/)
 - [Fare la prima GUI con Dromi](https://github.com/DeMENIGECO/Dromi/wiki/fare-la-prima-GUI-con-Dromi)
 - [Installare il primo pacchetto con pip (e usarlo)](https://github.com/DeMENIGECO/Dromi/wiki/Installare-il-primo-pacchetto-con-pip)
+
+## About delle versioni
+- 1.0.0
