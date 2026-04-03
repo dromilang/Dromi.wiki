@@ -1,6 +1,6 @@
 # Homepage
 
-> **Aggiornato a Dromi 1.0.0 _Ultima Versione_**
+> **Aggiornato a Dromi 1.0.1 _Ultima Versione_**
 
 Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
 
@@ -14,4 +14,5 @@ Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
 - [Fare un pacchetto per PIP e pubblicarlo](https://github.com/DeMENIGECO/Dromi/wiki/Fare-un-pacchetto-per-PIP-e-pubblicarlo)
 
 ## About delle versioni
+- [1.0.1](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.1)
 - [1.0.0](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.0)
