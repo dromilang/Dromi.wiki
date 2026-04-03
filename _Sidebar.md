@@ -11,7 +11,7 @@
 
 ## 🛠️ Sezioni
 - [Primi passi in dr](https://github.com/DeMENIGECO/Dromi/wiki?sect=inizio-con-i-dr#inizio-con-i-dr)  
-- [Essendo più seri...](https://github.com/DeMENIGECO/Dromi/wiki?sect=essendo-più-seri...#essendo-più-seri...)
+- [Essendo più seri...](https://github.com/DeMENIGECO/Dromi/wiki?sect=essendo-pi%C3%B9-seri...#essendo-pi%C3%B9-seri)
 - [About delle versioni](https://github.com/DeMENIGECO/Dromi/wiki?sect=about-delle-versioni#about-delle-versioni)
 
 ## 📖 Tutte le pagine
