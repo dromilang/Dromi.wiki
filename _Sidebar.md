@@ -20,6 +20,7 @@
 - [Installare il primo pacchetto con pip](https://github.com/DeMENIGECO/Dromi/wiki/Installare-il-primo-pacchetto-con-pip)
 - [About 1.0.0](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.0)
 - [Fare un pacchetto per PIP e pubblicarlo](https://github.com/DeMENIGECO/Dromi/wiki/Fare-un-pacchetto-per-PIP-e-pubblicarlo)
+- [About 1.0.1](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.1)
 
 ---
 
