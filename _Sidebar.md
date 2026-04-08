@@ -3,9 +3,6 @@
 ## 🏠 Home
 - [Home](https://github.com/DeMENIGECO/Dromi/wiki)
 
-## 📰 Versioni
-- [1.0.0](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.0)
-
 ## 📦 Download
 - [Downloads (Nel README)](https://github.com/DeMENIGECO/Dromi/blob/main/README.md?sect=installa#installa)
 
