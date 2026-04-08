@@ -26,7 +26,7 @@ A seconda dell'ora che avete caricato la zip dovrete aspettare. Il consiglio è 
 Digitate nel terminale:
 
 ```Bash
-droni.exe --mdl pip install <nome>
+dromi.exe --mdl pip install <nome>
 ```
 
 >Ricordate di modificare `<nome>` con il nome nella zip, ma togliete la parte .zip, quindi solo il nome, altrimenti PIP cercherà `<nome>.zip.zip`.
