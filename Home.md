@@ -1,6 +1,6 @@
 # Homepage
 
-> **Aggiornato a Dromi 1.0.2 _Ultima Versione_**
+> **Aggiornato a Dromi 1.0.3 _Ultima Versione_**
 
 Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
 
