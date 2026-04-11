@@ -20,4 +20,4 @@ Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
 - [1.0.0](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.0)
 
 ## Altro sul sito
-- [Tutte le funzioni](https://dromilang.wordpress.com/dr-functions/)
+- [Tutte le funzioni](https://demenigeco.github.io/dromilang/dr-functions)
