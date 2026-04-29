@@ -14,10 +14,13 @@ Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
 - [Fare un pacchetto per PIP e pubblicarlo](https://github.com/DeMENIGECO/Dromi/wiki/Fare-un-pacchetto-per-PIP-e-pubblicarlo)
 
 ## About delle versioni
+- [1.1.1](https://github.com/DeMENIGECO/Dromi/wiki/About-1.1.1)
+- [1.1.0](https://github.com/DeMENIGECO/Dromi/wiki/About-1.1.0)
 - [1.0.3](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.3)
 - [1.0.2](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.2)
 - [1.0.1](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.1)
 - [1.0.0](https://github.com/DeMENIGECO/Dromi/wiki/About-1.0.0)
+
 
 ## Altro sul sito
 - [Tutte le funzioni](https://demenigeco.github.io/dromilang/dr-functions)
