@@ -2,7 +2,7 @@
 
 ## 1. Scaricare una zip qualunque
 
-Andate nella repository [DromiPip](https://github.com/DeMENIGECO/DromiPip) e scaricate una zip qualunque.
+Andate nella repository [DromiPip](https://github.com/dromilang/DromiPip) e scaricate una zip qualunque.
 
 ## 2. Estraiamo.
 
@@ -17,7 +17,7 @@ Nella cartella in cui abbiamo mantenuto `__init__.py` e modificato `main.dr` (o 
 Poi rinominate la zip come volete. La raccomandazione è di fare nomi semplici e senza spazi.
 
 ## 5. Mettiamolo nel repo
-Sempre nel repo [DromiPip](https://github.com/DeMENIGECO/DromiPip), fate una pull request e caricate il file zip fatto.
+Sempre nel repo [DromiPip](https://github.com/dromilang/DromiPip), fate una pull request e caricate il file zip fatto.
 
 ## 6. Aspettiamo
 A seconda dell'ora che avete caricato la zip dovrete aspettare. Il consiglio è di aspettare 1-2 giorni e poi provare ad installarlo.
