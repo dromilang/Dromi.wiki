@@ -6,7 +6,7 @@ Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
 
 # Pagine
 ## Inizio con i dr
-- [Installare Dromi](https://github.com/dromilang/Dromiwiki/Installare-Dromi/)
+- [Installare Dromi](https://github.com/dromilang/Dromi/wiki/Installare-Dromi/)
 - [Fare la prima GUI con Dromi](https://github.com/dromilang/Dromi/wiki/fare-la-prima-GUI-con-Dromi)
 - [Installare il primo pacchetto con pip (e usarlo)](https://github.com/dromilang/Dromi/wiki/Installare-il-primo-pacchetto-con-pip)
 
