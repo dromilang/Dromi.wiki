@@ -1,6 +1,6 @@
 # Installare Dromi
 
-Prima di tutto, andate nel nosrto [README](https://github.com/DeMENIGECO/Dromi/tree/main/README.md) e scorri in basso fini alla sezione "Installa". Usate il link per scaricare l'ultima versione per le vostre specifiche.
+Prima di tutto, andate nel nosrto [README](https://github.com/dromilang/Dromi/tree/main/README.md) e scorri in basso fini alla sezione "Installa". Usate il link per scaricare l'ultima versione per le vostre specifiche.
 
 Dopo, all'apertura, vedrai questo:
 
@@ -12,4 +12,4 @@ Poi per installare segui le informazioni a schermo.
 >Ricorda che Dromi verrà installato solo per l'utente.
 
 Quando avrà finito, Vai alla home e poi il prossimo passaggio: \
-👉 [Vai alla Home](https://github.com/DeMENIGECO/Dromi/wiki/)
+👉 [Vai alla Home](https://github.com/dromilang/Dromi/wiki/)
