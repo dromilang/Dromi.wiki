@@ -17,6 +17,7 @@
 - [About 1.0.3](https://github.com/dromilang/Dromi/wiki/About-1.0.3)
 - [About 1.1.0](https://github.com/dromilang/Dromi/wiki/About-1.1.0)
 - [About 1.1.1](https://github.com/dromilang/Dromi/wiki/About-1.1.1)
+- [About 1.1.2](https://github.com/dromilang/Dromi/wiki/About-1.1.2)
 
 
 ---
