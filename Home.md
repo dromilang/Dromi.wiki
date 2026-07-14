@@ -14,6 +14,7 @@ Questa Wiki Vi condurrà a diventare Professionisti in Dromi!
 - [Fare un pacchetto per PIP e pubblicarlo](https://github.com/dromilang/Dromi/wiki/Fare-un-pacchetto-per-PIP-e-pubblicarlo)
 
 ## About delle versioni
+- [1.1.2](https://github.com/dromilang/Dromi/wiki/About-1.1.2)
 - [1.1.1](https://github.com/dromilang/Dromi/wiki/About-1.1.1)
 - [1.1.0](https://github.com/dromilang/Dromi/wiki/About-1.1.0)
 - [1.0.3](https://github.com/dromilang/Dromi/wiki/About-1.0.3)
